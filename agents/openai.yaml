@@ -1,0 +1,4 @@
+interface:
+  display_name: "实习技能"
+  short_description: "通过个人 Edge 发布教师社区 testb 或填写并提交前后端联合生产上线工单"
+  default_prompt: "使用 $internship 按指定环境处理教师社区发布。发布生产时核对 GitLab 标签，填好并直接提交联合上线工单。只填草稿时不提交。testb 用 test 分支提交并启动。"

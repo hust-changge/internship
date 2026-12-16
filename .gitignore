@@ -1,0 +1,9 @@
+*.local.json
+.env
+.env.*
+__pycache__/
+*.py[cod]
+running.lock
+production-*.json
+*-frontend.json
+*-backend.json

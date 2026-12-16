@@ -1,0 +1,18 @@
+{
+  "cycling_host": "cycling.example.invalid",
+  "gitlab_host": "gitlab.example.invalid",
+  "gitlab_project": "group/project",
+  "developer": "",
+  "tester": "",
+  "edge_profile": "",
+  "frontend": {
+    "name": "project-frontend",
+    "app_id": "",
+    "testb_id": ""
+  },
+  "backend": {
+    "name": "project-backend",
+    "app_id": "",
+    "testb_id": ""
+  }
+}
